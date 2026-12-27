@@ -1,6 +1,6 @@
 SERVICE_NAME=hello-world-printer
 DOCKER_IMG_NAME=$(SERVICE_NAME)
-USERNAME=marcinwojna
+USERNAME=mwojna
 TAG=$(USERNAME)/$(DOCKER_IMG_NAME)
 
 .PHONY: deps run test test_verbose lint docker_build docker_run docker_stop docker_start docker_push docker_remove
